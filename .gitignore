@@ -1,0 +1,17 @@
+# GitHub Pages serves every tracked file on main, so only site files are tracked.
+# To publish a new file, add it to this list.
+/*
+!/.gitignore
+!/.nojekyll
+!/CNAME
+!/index.html
+!/favicon.svg
+!/robots.txt
+!/sitemap.xml
+!/cv.pdf
+!/101_Persistence.pdf
+!/103_NewsConsump.pdf
+!/106_ValueReturn.pdf
+!/Portrait05-400w.jpg
+!/Portrait05-400w.webp
+!/Portrait05-600w.webp
